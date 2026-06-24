@@ -1,0 +1,12 @@
+brew "bottom"
+brew "fetch"
+brew "gh"
+brew "go"
+brew "neovim"
+brew "tldr"
+brew "tree"
+brew "uv"
+brew "zoxide"
+
+cask "ghostty"
+cask "temurin@21"
