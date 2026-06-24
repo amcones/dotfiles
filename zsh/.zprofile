@@ -12,3 +12,7 @@ fi
 if [[ -r "$HOME/.cargo/env" ]]; then
   source "$HOME/.cargo/env"
 fi
+
+# Fast Node Manager
+
+eval "$(fnm env)"

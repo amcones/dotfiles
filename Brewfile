@@ -1,11 +1,13 @@
 brew "bottom"
 brew "fetch"
+brew "fnm"
 brew "gh"
 brew "go"
 brew "neovim"
 brew "tldr"
 brew "tree"
 brew "uv"
+brew "wget"
 brew "zoxide"
 
 cask "ghostty"
