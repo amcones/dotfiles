@@ -1,6 +1,7 @@
 brew "bat"
 brew "bottom"
 brew "eza"
+brew "fastfetch"
 brew "fd"
 brew "fetch"
 brew "fzf"
