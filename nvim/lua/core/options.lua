@@ -52,7 +52,7 @@ vim.o.mouse = "a"
 vim.o.backup = false
 vim.o.writebackup = false
 vim.o.swapfile = false
--- smaller updatetime 
+-- smaller updatetime
 vim.o.updatetime = 300
 -- 等待mappings
 vim.o.timeoutlen = 300
@@ -73,3 +73,5 @@ vim.o.pumheight = 10
 vim.o.showtabline = 2
 -- 语法高亮
 vim.opt.syntax = "enable"
+-- 使用系统剪贴板
+vim.opt.clipboard = "unnamedplus"
