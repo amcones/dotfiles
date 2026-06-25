@@ -28,7 +28,8 @@ fi
 for config_file in \
   "$HOME/.config/zsh/dev.zsh" \
   "$HOME/.config/zsh/tools.zsh" \
-  "$HOME/.config/zsh/aliases.zsh"; do
+  "$HOME/.config/zsh/aliases.zsh" \
+  "$HOME/.config/zsh/proxy.zsh" ; do
   [[ -r "$config_file" ]] && source "$config_file"
 done
 unset config_file

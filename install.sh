@@ -58,6 +58,7 @@ link_file "$DOTFILES_DIR/zsh/.p10k.zsh" "$HOME/.p10k.zsh"
 link_file "$DOTFILES_DIR/zsh/.config/zsh/dev.zsh" "$HOME/.config/zsh/dev.zsh"
 link_file "$DOTFILES_DIR/zsh/.config/zsh/tools.zsh" "$HOME/.config/zsh/tools.zsh"
 link_file "$DOTFILES_DIR/zsh/.config/zsh/aliases.zsh" "$HOME/.config/zsh/aliases.zsh"
+link_file "$DOTFILES_DIR/zsh/.config/zsh/proxy.zsh" "$HOME/.config/zsh/proxy.zsh"
 link_file "$DOTFILES_DIR/nvim" "$HOME/.config/nvim"
 link_file "$DOTFILES_DIR/mise" "$HOME/.config/mise"
 
