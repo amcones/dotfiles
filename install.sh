@@ -59,6 +59,7 @@ link_file "$DOTFILES_DIR/zsh/.config/zsh/dev.zsh" "$HOME/.config/zsh/dev.zsh"
 link_file "$DOTFILES_DIR/zsh/.config/zsh/tools.zsh" "$HOME/.config/zsh/tools.zsh"
 link_file "$DOTFILES_DIR/zsh/.config/zsh/aliases.zsh" "$HOME/.config/zsh/aliases.zsh"
 link_file "$DOTFILES_DIR/nvim" "$HOME/.config/nvim"
+link_file "$DOTFILES_DIR/mise" "$HOME/.config/mise"
 
 ensure_git_clone \
   "https://github.com/zsh-users/zsh-autosuggestions.git" \
@@ -73,6 +74,8 @@ ensure_git_clone \
   "$HOME/.oh-my-zsh/custom/themes/powerlevel10k"
 
 run_brew_bundle
+
+mise install
 
 print ""
 print "Done. Open a new terminal or run: exec zsh -l"

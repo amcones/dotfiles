@@ -38,3 +38,6 @@ unset config_file
 
 # zoxide
 eval "$(zoxide init zsh)"
+
+# mise
+eval "$(mise activate zsh)"

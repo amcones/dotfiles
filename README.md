@@ -13,7 +13,15 @@ Personal shell configuration for macOS.
 - `~/.config/zsh/aliases.zsh`: personal aliases.
 - `Brewfile`: Homebrew formulae and casks.
 - `~/.config/nvim`: Neovim config.
+- `~/.config/mise`: mise based dev env management.
 - `scripts/update-brewfile.sh`: regenerate `Brewfile` from installed top-level Homebrew packages.
+
+## Env Management Philosophy
+
+1. Python env management:
+   1. System Python
+   2. Homebrew runtime dependencies Python 
+   3. mise global Python (main)
 
 ## First-time setup on a new Mac
 
@@ -63,12 +71,14 @@ Personal shell configuration for macOS.
 
 8. Neovim config is linked automatically to `~/.config/nvim` by `install.sh`.
 
+9. mise config is linked automatically to `~/.config/mise` by `install.sh`.
+
 ## Updating Brewfile
 
 After installing a new top-level Homebrew formula or cask, run:
 
 ```sh
-./scripts/update-brewfile.sh
+brewfile-sync
 ```
 
 That rewrites `Brewfile` from your currently installed top-level Homebrew packages.
@@ -84,3 +94,4 @@ git add .
 git commit -m "Update dotfiles"
 git push
 ```
+
