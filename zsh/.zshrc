@@ -42,3 +42,11 @@ eval "$(zoxide init zsh)"
 
 # mise
 eval "$(mise activate zsh)"
+
+# pnpm
+export PNPM_HOME="/Users/uli/Library/pnpm"
+case ":$PATH:" in
+  *":$PNPM_HOME/bin:"*) ;;
+  *) export PATH="$PNPM_HOME/bin:$PATH" ;;
+esac
+
