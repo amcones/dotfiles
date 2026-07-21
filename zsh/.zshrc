@@ -50,3 +50,6 @@ case ":$PATH:" in
   *) export PATH="$PNPM_HOME/bin:$PATH" ;;
 esac
 
+# user bin
+export PATH="$HOME/.local/bin:$PATH"
+
