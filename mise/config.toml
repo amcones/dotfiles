@@ -4,3 +4,9 @@ java = "latest"
 node = "lts"
 pnpm = "latest"
 python = "latest"
+
+[env]
+GOPATH = "$HOME/.local/share/go"
+
+[settings]
+env_shell_expand = true

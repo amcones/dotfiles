@@ -13,3 +13,5 @@ if [[ -r "$HOME/.cargo/env" ]]; then
   source "$HOME/.cargo/env"
 fi
 
+
+export PATH="$HOME/.elan/bin:$PATH"

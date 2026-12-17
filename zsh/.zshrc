@@ -53,3 +53,13 @@ esac
 # user bin
 export PATH="$HOME/.local/bin:$PATH"
 
+# user func
+fpath=(~/.zfunc $fpath); autoload -Uz compinit && compinit
+
+export PATH=/Users/uli/.local/bin:$PATH
+fpath=(~/.zfunc $fpath)
+autoload -Uz compinit && compinit
+
+# .NET SDK
+export DOTNET_ROOT="$HOME/.dotnet"
+export PATH="$DOTNET_ROOT:$DOTNET_ROOT/tools:$PATH"
