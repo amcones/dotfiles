@@ -54,7 +54,6 @@ link_file() {
 link_file "$DOTFILES_DIR/zsh/.zshenv" "$HOME/.zshenv"
 link_file "$DOTFILES_DIR/zsh/.zprofile" "$HOME/.zprofile"
 link_file "$DOTFILES_DIR/zsh/.zshrc" "$HOME/.zshrc"
-link_file "$DOTFILES_DIR/zsh/.p10k.zsh" "$HOME/.p10k.zsh"
 link_file "$DOTFILES_DIR/zsh/.config/zsh/dev.zsh" "$HOME/.config/zsh/dev.zsh"
 link_file "$DOTFILES_DIR/zsh/.config/zsh/tools.zsh" "$HOME/.config/zsh/tools.zsh"
 link_file "$DOTFILES_DIR/zsh/.config/zsh/aliases.zsh" "$HOME/.config/zsh/aliases.zsh"
@@ -70,15 +69,9 @@ ensure_git_clone \
   "https://github.com/zsh-users/zsh-syntax-highlighting.git" \
   "$HOME/.oh-my-zsh/custom/plugins/zsh-syntax-highlighting"
 
-ensure_git_clone \
-  "https://github.com/romkatv/powerlevel10k.git" \
-  "$HOME/.oh-my-zsh/custom/themes/powerlevel10k"
-
 run_brew_bundle
 
 mise install
 
 print ""
 print "Done. Open a new terminal or run: exec zsh -l"
-print "To use Powerlevel10k with Oh My Zsh:"
-print "  p10k configure"

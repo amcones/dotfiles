@@ -6,8 +6,7 @@ Personal shell configuration for macOS.
 
 - `~/.zshenv`: intentionally minimal, safe for scripts.
 - `~/.zprofile`: login environment for Homebrew and Rust.
-- `~/.zshrc`: Oh My Zsh, Powerlevel10k-ready prompt loading, and custom zsh modules.
-- `~/.p10k.zsh`: Powerlevel10k prompt config.
+- `~/.zshrc`: Oh My Zsh and custom zsh modules.
 - `~/.config/zsh/dev.zsh`: development-specific shell config.
 - `~/.config/zsh/tools.zsh`: tool-specific shell config.
 - `~/.config/zsh/aliases.zsh`: personal aliases.
@@ -55,23 +54,16 @@ Personal shell configuration for macOS.
    "$HOME/.dotfiles/install.sh"
    ```
 
-6. Optional: install Powerlevel10k:
-
-   ```sh
-   git clone --depth=1 https://github.com/romkatv/powerlevel10k.git "$HOME/.oh-my-zsh/custom/themes/powerlevel10k"
-   p10k configure
-   ```
-
-7. Restore Homebrew packages:
+6. Restore Homebrew packages:
 
    ```sh
    cd "$HOME/.dotfiles"
    brew bundle --file Brewfile
    ```
 
-8. Neovim config is linked automatically to `~/.config/nvim` by `install.sh`.
+7. Neovim config is linked automatically to `~/.config/nvim` by `install.sh`.
 
-9. mise config is linked automatically to `~/.config/mise` by `install.sh`.
+8. mise config is linked automatically to `~/.config/mise` by `install.sh`.
 
 ## Updating Brewfile
 
